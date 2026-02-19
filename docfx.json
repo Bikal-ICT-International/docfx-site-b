@@ -1,0 +1,38 @@
+{
+  "$schema": "https://dotnet.github.io",
+  "metadata": [
+    {
+      "src": [
+        {
+          "files": ["**/*.csproj"],
+          "cwd": ".",
+          "exclude": ["**/bin/**", "**/obj/**"]
+        }
+      ],
+      "dest": "api"
+    }
+  ],
+  "build": {
+    "content": [
+      {
+        "files": ["**/*.{md,yml}"],
+        "exclude": ["_site/**", "obj/**"]
+      }
+    ],
+    "resource": [
+      {
+        "files": ["images/**"]
+      }
+    ],
+    "dest": "_site",
+    "template": ["default", "modern"], 
+    "globalMetadata": {
+      "_appLogoPath": "images/logo.svg",
+      "_appTitle": "ictinternational.com",
+      "_appName": "ictinternational.com",
+      "_enableSearch": true,
+      "_basePath": "/docfx-site/",
+      "_appFooter": "<span>Copyright © 2026 ICT International</span>"
+    }
+  }
+}
